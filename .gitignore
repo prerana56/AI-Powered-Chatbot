@@ -1,0 +1,6 @@
+# Ignore Python virtual environment
+backend/venv/
+__pycache__/
+*.pyc
+.env
+
